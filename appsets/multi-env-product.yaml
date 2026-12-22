@@ -19,7 +19,7 @@ spec:
     spec:
       project: default
       source:
-        repoURL: https://github.com/letslearn207/flipkart-gitops.git
+        repoURL: https://github.com/wolf-aman/Flipkart-GitOps.git
         targetRevision: HEAD
         path: apps/product
       destination:
